@@ -1,0 +1,95 @@
+{
+ "name": "about-me",
+ "area": "Teach Claude",
+ "line": "You tell Claude about you once, not every time",
+ "object": "diary",
+ "asks": [
+  {
+   "when": "It’s my first day here",
+   "add": "nothing, just answer the questions",
+   "gives": "One page your other skills read",
+   "words": "start setup new first begin"
+  },
+  {
+   "when": "Something has changed",
+   "add": "what is different now",
+   "gives": "Your page, up to date",
+   "words": "update changed new job moved"
+  },
+  {
+   "when": "It doesn’t sound like me",
+   "add": "what’s wrong, and three messages you really wrote",
+   "gives": "Your voice on the page, for every skill",
+   "words": "voice tone style sound rules robot"
+  },
+  {
+   "when": "What does Claude know about me?",
+   "add": "“show me my page”",
+   "gives": "The page, and where it is saved",
+   "words": "show see where saved page delete remove private"
+  }
+ ],
+ "tools": [],
+ "jobs": [],
+ "miss": {},
+ "reads": [
+  "What you tell it"
+ ],
+ "steps": [
+  [
+   "Ask seven things",
+   "The same seven for everyone. “Not decided” is fine.",
+   "cup"
+  ],
+  [
+   "Hear how you write",
+   "Three real messages of yours are enough.",
+   "envelope"
+  ],
+  [
+   "Fill in the page",
+   "Your words, no guesses in the gaps.",
+   "pen"
+  ],
+  [
+   "Show it to you",
+   "You correct it and say yes.",
+   "check"
+  ],
+  [
+   "Save it",
+   "In your own Claude, as a skill called who-i-am.",
+   "box"
+  ]
+ ],
+ "links": [
+  [
+   "write-in-my-voice",
+   "learns your voice from it"
+  ],
+  [
+   "plan-my-week",
+   "knows how many hours you have"
+  ],
+  [
+   "check-this",
+   "knows if a text sounds like you"
+  ]
+ ],
+ "yes": "Nothing is saved before your yes.",
+ "never": "Fills a gap with a guess.",
+ "get": "One page every other skill reads",
+ "has": {
+  "when": "It's my first day with this library.",
+  "notfor": "Planning my days.",
+  "steps": "Ask one question at a time, seven at most",
+  "reads": "If it already exists, read it and ask only what changed.",
+  "yes": "Show me the page and save it only after my yes.",
+  "check": "Every line comes from something I said.",
+  "result": "The finished page."
+ },
+ "example": {
+  "ask": "What she wants Claude for, a few sentences about her days, her Spanish exam and three messages she really wrote.",
+  "out": "I found no page about you yet, so this is a new one. You gave me enough to fill it in, so I skipped the questions. Here is the draft. Nothing is saved yet.\n\n**What I want Claude for**\nEmails, planning my week, and learning Spanish.\n\n**What I do**\nI work in a school office until three. I have two kids.\n\n**What I'm working towards**\nA Spanish exam in June.\n\n**My time**\nAbout 8 free hours a week, mostly evenings.\n\n**Who I write to**\nTeachers, my sister and my landlord.\n\n**How I sound**\nShort and warm, in plain words. I get to the point, with no formal padding. I thank people directly and I suggest a new time when I can't manage something. My own examples:\n- \"Hi Eva, all good here, call you Sunday.\"\n- \"Sorry, today is a mess, tomorrow?\"\n- \"Thank you, you saved my morning.\"\n\n**Private**\nMy kids' names stay private. Don't use them or ask for them.\n\n**My rules**\n- Don't push me to do more. Fit things into the time I have, and leave out the rest.\n\n**Two gaps that matter most**\n1. **The exam:** the level, the date in June, and which parts are hardest. These are \"not decided\". Without them, a Spanish plan would be a guess.\n2. **Your evenings:** which evenings are actually free, and how long they are. This is also \"not decided\". Plan my week needs it.\n\nI also don't know who Eva is. I left her out of \"Who I write to\" instead of guessing.\n\n**Do you want me to save this?** Say yes, or tell me what to change. After a yes, I'll save it as a skill called `who-i-am`. I'll then tell you where it is and how to change or remove it. I'll also ask separately whether you want me to know it at the start of every chat."
+ }
+}

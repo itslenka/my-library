@@ -1,0 +1,82 @@
+{
+ "name": "write-in-my-voice",
+ "area": "Writing",
+ "line": "Writes messages that sound like you",
+ "object": "pen",
+ "asks": [
+  {
+   "when": "I have to answer someone",
+   "add": "the message, and what you want to say",
+   "gives": "A reply ready to send",
+   "words": "reply email message answer customer"
+  },
+  {
+   "when": "I don't know how to say it",
+   "add": "who it’s for, and what you’d say to a friend",
+   "gives": "Two versions, warmer and more direct",
+   "words": "say no sorry difficult hard awkward money"
+  },
+  {
+   "when": "This sounds stiff",
+   "add": "the text you have now",
+   "gives": "The same thing, in your words",
+   "words": "rewrite shorter boring formal ai"
+  }
+ ],
+ "tools": [],
+ "jobs": [],
+ "miss": {},
+ "reads": [
+  "The page about you",
+  "The message you got"
+ ],
+ "steps": [
+  [
+   "Ask who reads it",
+   "And what should happen after they do.",
+   "cup"
+  ],
+  [
+   "Say the main thing",
+   "It comes in the first two sentences.",
+   "lamp"
+  ],
+  [
+   "Write it short",
+   "Your words where you gave some.",
+   "envelope"
+  ],
+  [
+   "Mark the gaps",
+   "Where only you know the answer, it asks.",
+   "flag"
+  ],
+  [
+   "Check the promises",
+   "Every date and number must come from you.",
+   "lens"
+  ]
+ ],
+ "links": [
+  [
+   "check-this",
+   "a second look before you send"
+  ]
+ ],
+ "yes": "You send it. Claude only writes the draft.",
+ "never": "Invents an excuse, a feeling or a promise.",
+ "get": "A text ready to copy",
+ "has": {
+  "when": "I have to answer someone and keep putting it off.",
+  "notfor": "Checking a finished text for mistakes.",
+  "steps": "Say the main thing in the first two sentences.",
+  "reads": "Look there for how I sound and who I write to.",
+  "yes": "You never send anything, I do.",
+  "check": "Every date, number and promise comes from me.",
+  "result": "The text, ready to copy."
+ },
+ "example": {
+  "ask": "“the landlord wants to raise the rent by 90 euros and i want to ask for less and for the bathroom to be fixed first. it’s been leaking since september”",
+  "out": "Here are two versions. Both are short and put the main point first.\n\n**Warmer**\n\nSubject: Rent from January and the bathroom\n\nHi [YOU DECIDE: landlord's name],\n\nThank you for letting me know about the rent. I'd like to ask for a smaller increase than 90 euros, and for the bathroom to be fixed before the new rent starts.\n\nThe bathroom has been leaking since September. [YOU DECIDE: did you already tell them about it? If yes, when and how? If not, add \"I should have written sooner.\"] I'd like it repaired first, and then I'm happy to talk about the rent.\n\nCould you do [YOU DECIDE: the increase you'd accept, in euros] a month instead? Could someone also come to look at the bathroom [YOU DECIDE: when you're free, e.g. \"this week\" or specific days]?\n\nThanks, and I hope we can sort this out together.\n[YOU DECIDE: your name]\n\n**More direct**\n\nSubject: Rent increase and the bathroom leak\n\nHi [YOU DECIDE: landlord's name],\n\nI can't agree to a 90 euro increase from January. I'm asking for [YOU DECIDE: the increase you'd accept, in euros] instead, and for the bathroom to be fixed first.\n\nThe bathroom has been leaking since September. [YOU DECIDE: did you already report it? Add when and how, or leave this out.] I'd like a repair date before we agree on any new rent.\n\nPlease let me know by [YOU DECIDE: your deadline, since January is only days away].\n\n[YOU DECIDE: your name]\n\n**What still needs you**\n- The landlord's name and your name.\n- The increase you'd accept. I didn't want to guess a number.\n- Whether and when you already reported the leak. If you did, say so, because it helps your case.\n- Whether you can give a date for the repair visit or a reply deadline.\n- Whether it should be in English or another language.\n\nI kept it to one exclamation-free paragraph per point, as you like it. Also, since you're asking about rent, check your contract or local rules to see if a January increase needs more notice. I haven't checked that, so I can't tell you it's true."
+ }
+}

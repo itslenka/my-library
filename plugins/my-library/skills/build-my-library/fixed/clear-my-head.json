@@ -1,0 +1,82 @@
+{
+ "name": "clear-my-head",
+ "area": "My head is full",
+ "line": "Sorts the chaos into one next thing",
+ "object": "brain",
+ "asks": [
+  {
+   "when": "Everything feels urgent",
+   "add": "everything that is on your mind, in any order",
+   "gives": "One thing to start with, the rest on a list",
+   "words": "overwhelmed stress panic chaos anxious busy"
+  },
+  {
+   "when": "I have too many ideas",
+   "add": "all the ideas, even the silly ones",
+   "gives": "One idea to try first",
+   "words": "ideas choose stuck start project"
+  },
+  {
+   "when": "I can't decide",
+   "add": "what you are choosing between, and why it’s hard",
+   "gives": "A small table and one clear pick",
+   "words": "decision decide choose options"
+  }
+ ],
+ "tools": [],
+ "jobs": [],
+ "miss": {},
+ "reads": [
+  "The page about you",
+  "Everything on your mind"
+ ],
+ "steps": [
+  [
+   "Pour it all out",
+   "Any order, any mess. Nothing gets lost.",
+   "note"
+  ],
+  [
+   "Sort the pile",
+   "Ideas, tasks, decisions and worries, in your words.",
+   "drawers"
+  ],
+  [
+   "Find the real deadline",
+   "What can’t wait, and what only feels that way.",
+   "hourglass"
+  ],
+  [
+   "Pick one thing",
+   "Small enough to start in ten minutes.",
+   "flag"
+  ],
+  [
+   "Park the rest",
+   "Everything else stays safe in a list.",
+   "box"
+  ]
+ ],
+ "links": [
+  [
+   "plan-my-week",
+   "puts it into your week"
+  ]
+ ],
+ "yes": "Nothing is dropped for good until you say so.",
+ "never": "Tells you an idea will surely work.",
+ "get": "One next thing and your first ten minutes",
+ "has": {
+  "when": "Everything feels urgent and I can't start.",
+  "notfor": "Putting a list of tasks into days.",
+  "steps": "Sort it into ideas, tasks, decisions and worries.",
+  "reads": "Then read everything I poured out, to the end, before you sort any of it.",
+  "yes": "Drop something for good only after I say yes.",
+  "check": "Go through my message once more: everything I wrote is somewhere in the answer.",
+  "result": "The one next thing, and why."
+ },
+ "example": {
+  "ask": "“spanish exam in june and i havent opened the book, kitchen shelf fell down, eva wants to come for a week, dentist, i want to start running, school trip money due friday…”",
+  "out": "**Your one next thing: the school trip money.**\n\nIt's due Friday and it's money, so it has a real deadline. It also takes about five minutes and clears one item completely.\n\n**Your first ten minutes**\n1. Find the trip note or the payment message and check the amount and how to pay (cash in an envelope, or online).\n2. Pay it now, or put the envelope in the kids' bag.\n3. Stop there.\n\n**Sorted**\n\n| Type | What |\n|---|---|\n| Tasks | School trip money (Friday). Dentist. Kitchen shelf fell down. Open the Spanish book. |\n| Decisions | Eva wants to come for a week: yes or no, and when. Painting the bedroom: yes or no. |\n| Ideas | Start running. Paint the bedroom. |\n| Worries | Spanish exam in June and I haven't opened the book. I feel bad I don't play with the kids enough. |\n\n**What can't wait**\n- The school trip money, because of Friday.\n- Eva, because she's waiting for an answer. A short reply is enough, like \"Hi Eva, let me check dates, call you Sunday.\"\n- The shelf, if it's a safety problem or something you need to tell the landlord about. That depends on what the shelf is attached to, so you'll need to check.\n\n**What only feels urgent**\n- The Spanish exam. It's in June and you haven't started, but nothing is due this week. It's a worry, and the task underneath it is small: open the book once.\n- Running and painting. They're ideas, with no date on either.\n- Feeling bad about the kids. I named it and I'm not trying to fix it here. One thing that may help is that the shelf and Eva's visit are both things you could do with the kids around.\n\n**Parked (nothing deleted)**\n- Dentist: book a call when you have a quiet 5 minutes.\n- Kitchen shelf: look at it this week, and decide whether the landlord needs to know.\n- Eva's visit: answer after Friday, then pick dates.\n- Spanish: open the book for 10 minutes one evening, before you plan anything bigger.\n- Running: an idea for later, and a first try could be one short run.\n- Bedroom painting: an idea, and you'd probably need to check with the landlord first.\n- Playing with the kids: park it as a worry. I'd decide on it only after the trip money and Eva are sorted.\n\nI used your page for your free hours and the people you write to. Tell me if you'd like me to draft the reply to Eva next."
+ }
+}

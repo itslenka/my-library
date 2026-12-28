@@ -1,0 +1,82 @@
+{
+ "name": "plan-my-week",
+ "area": "My head is full",
+ "line": "Fits your list into the hours you have",
+ "object": "clock",
+ "asks": [
+  {
+   "when": "I can't fit it all in",
+   "add": "your list and how many hours you really have",
+   "gives": "A week that fits, and what can wait",
+   "words": "busy overwhelmed time plan week late"
+  },
+  {
+   "when": "I have a free evening",
+   "add": "how long you have, and what is waiting",
+   "gives": "One good use of those hours",
+   "words": "bored tired rest free evening weekend"
+  },
+  {
+   "when": "What do I do first today?",
+   "add": "your list and when you have to stop",
+   "gives": "One thing to begin with, and why",
+   "words": "today priority tomorrow morning"
+  }
+ ],
+ "tools": [],
+ "jobs": [],
+ "miss": {},
+ "reads": [
+  "The page about you",
+  "Your list and free hours"
+ ],
+ "steps": [
+  [
+   "Take the whole list",
+   "Everything you wrote, plus the hours you have.",
+   "list"
+  ],
+  [
+   "Add up the time",
+   "Your estimates first. Its own are marked as guesses.",
+   "calc"
+  ],
+  [
+   "Cut what won’t fit",
+   "A fifth of your hours stays empty on purpose.",
+   "hourglass"
+  ],
+  [
+   "Choose three things",
+   "One of them is what matters to you most.",
+   "flag"
+  ],
+  [
+   "Put small jobs together",
+   "The admin goes into one block.",
+   "box"
+  ]
+ ],
+ "links": [
+  [
+   "clear-my-head",
+   "when you can’t choose"
+  ]
+ ],
+ "yes": "Deadlines with other people move only after your yes.",
+ "never": "Plans more hours than you have.",
+ "get": "A week that fits, and a list of what can wait",
+ "has": {
+  "when": "My list is longer than my week.",
+  "notfor": "Choosing between ideas or calming a full head.",
+  "steps": "Ask for the list and my free hours if I didn't give both.",
+  "reads": "Look there for my free hours, what I am working towards and the times I keep free.",
+  "yes": "Move a deadline that involves someone else only after I say yes.",
+  "check": "Add the hours up again. Planned and empty together are what I have.",
+  "result": "The week in one sentence."
+ },
+ "example": {
+  "ask": "“i have 8 hours. spanish 4 lessons, fix the shelf, groceries, school trip money by friday, call eva, one evening for nothing…”",
+  "out": "**The week in one sentence:** Pay the trip money and call Eva on Monday, do Spanish in four short lessons, keep Thursday evening for nothing, and leave the shelf and winter clothes for next week.\n\n**Three priorities**\n1. **School trip money by Friday.** Do it first thing Monday. First step: find the amount and the payment details in the school's message.\n2. **Spanish, 4 lessons (for the June exam).** About 25 minutes each, my guess. First step: put the first one on Tuesday evening, right after your run.\n3. **Call Eva.** First step: text her on Monday, \"Hi Eva, call you tonight?\"\n\n**The week**\n- **Mon:** Admin block, 1h.\n- **Tue:** Spanish lesson 1 (25 min) and run 1 (35 min).\n- **Wed:** Spanish lesson 2 (25 min) and groceries (1h).\n- **Thu:** Nothing. The whole evening is yours.\n- **Fri:** Spanish lesson 3 (25 min).\n- **Sat:** Spanish lesson 4 (25 min) and run 2 (35 min).\n- **Sun:** Empty.\n\n**Admin block (Monday, 1h, my guess)**\n- Pay the school trip money (10 min)\n- Call Eva (30 min)\n- Send photos to grandma (20 min)\n\n**Not happening this week**\n- **Fix the shelf (about 1h, my guess).** It has no deadline, and fitting it in would eat the empty time.\n- **Sort winter clothes (about 1h, my guess).** Same reason. Put the shelf first next week, then the clothes.\n\n**Hours**\n- **Free:** 8h\n- **Planned:** about 6h 20min\n- **Left empty:** about 1h 40min\n\nAll ten items from your list are accounted for: eight are in the plan and two are moved to next week."
+ }
+}

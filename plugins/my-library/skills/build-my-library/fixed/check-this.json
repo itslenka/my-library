@@ -1,0 +1,82 @@
+{
+ "name": "check-this",
+ "area": "Check it first",
+ "line": "Finds mistakes before somebody else does",
+ "object": "check",
+ "asks": [
+  {
+   "when": "Can I send this?",
+   "add": "the text, and who it’s for",
+   "gives": "A yes or no, and what to fix",
+   "words": "send mistake email offer proofread"
+  },
+  {
+   "when": "AI wrote this and I’m not sure",
+   "add": "what it wrote, and what it was for",
+   "gives": "Every fact checked for a source",
+   "words": "ai wrong true fact made up"
+  },
+  {
+   "when": "Does this add up?",
+   "add": "the numbers or the plan",
+   "gives": "Every sum done again, written out",
+   "words": "sum numbers math plan budget"
+  }
+ ],
+ "tools": [],
+ "jobs": [],
+ "miss": {},
+ "reads": [
+  "The page about you",
+  "The finished text"
+ ],
+ "steps": [
+  [
+   "Ask who it’s for",
+   "Who reads it, and what should they do?",
+   "note"
+  ],
+  [
+   "Trace every fact",
+   "Your page, your message, or no source.",
+   "lens"
+  ],
+  [
+   "Redo the sums",
+   "Every one, written out.",
+   "calc"
+  ],
+  [
+   "Read it as them",
+   "Where would they stop or get lost?",
+   "mirror"
+  ],
+  [
+   "Give a verdict",
+   "Send it, fix it, or don’t send it.",
+   "scales"
+  ]
+ ],
+ "links": [
+  [
+   "write-in-my-voice",
+   "when it needs new words"
+  ]
+ ],
+ "yes": "It changes your text only after your yes.",
+ "never": "Praises you to be nice.",
+ "get": "A clear verdict, the worst problems first",
+ "has": {
+  "when": "I'm about to send something and I'm not sure.",
+  "notfor": "Writing it from the beginning.",
+  "steps": "List every fact, number, name, date and promise.",
+  "reads": "Then read the whole thing once as it is, before you look for mistakes.",
+  "yes": "Change the text only after I say yes.",
+  "check": "Every problem quotes the exact place.",
+  "result": "The verdict: Send it, Fix it or Don't send it."
+ },
+ "example": {
+  "ask": "“Bus 6 €, ticket 8 €, lunch 5 €, together 18 € per child. We are 24 children so I need 432 €. Please send it soon.”",
+  "out": "**Fix it**\n\nFor: parents of your class. They should pay money.\n\n**Facts and sources**\n- \"Friday 14th\": your message. No month is given, so I can't check the weekday.\n- \"Bus 6 €\", \"ticket 8 €\", \"lunch 5 €\": your message, no other source.\n- \"together 18 € per child\": your message, and it is wrong (see 1).\n- \"24 children\": your message.\n- \"432 €\": your message, and it follows from the wrong 18 €.\n\n**Sums**\n- 6 + 8 + 5 = **19**, not 18.\n- 24 × 18 = 432, so the total matches the wrong per-child price.\n- 24 × 19 = **456**.\n\n**Problems, worst first**\n1. \"together 18 € per child\" and \"I need 432 €\": the three prices add up to 19 €. If they are right, you need 456 €, which is 24 € more. If 18 € is right, one of the prices is wrong. Fix this before anything else, because parents will pay the wrong amount.\n2. \"Please send it soon\": parents can't tell how or when to pay. There is no deadline, no payment method (cash, transfer or envelope), no recipient and no account number. \"Soon\" will give you 24 different answers.\n3. \"the trip is on Friday 14th\": there is no month, no destination and no meeting time or place. Parents may also ask what the \"ticket\" is for.\n4. \"ticket 8 €\": it isn't clear what this ticket is for, and \"bus\" and \"ticket\" may look like the same thing. One word of explanation would help, for example \"entry ticket\".\n5. The message has no sign-off or name. Your usual style, \"Hi Eva, all good here, call you Sunday.\", is short and warm. This reads a little cold, especially \"I need 432 €\". It isn't wrong, but you could add a \"Thank you\".\n\n**What I couldn't check**\n- Whether the prices, the child count and the date are correct. I only have your message.\n- Which month the 14th falls in.\n- Whether a sign-off is expected in your class group.\n\nI haven't changed anything. Tell me which total is right and how parents should pay, and I'll fix it."
+ }
+}

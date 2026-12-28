@@ -1,0 +1,97 @@
+{
+ "name": "make-a-skill",
+ "area": "Teach Claude",
+ "line": "Turns a job you repeat into your own skill",
+ "object": "butterfly",
+ "asks": [
+  {
+   "when": "I explain this every time",
+   "add": "what you keep asking for, and one good example",
+   "gives": "A skill that does it your way",
+   "words": "repeat again automate teach skill explain"
+  },
+  {
+   "when": "I do this every week",
+   "add": "what you get, what you do with it, and the result",
+   "gives": "The same job in one sentence from you",
+   "words": "weekly routine monthly habit same delegate"
+  },
+  {
+   "when": "I don’t know what to teach it",
+   "add": "what you did last week, the boring parts too",
+   "gives": "Up to three jobs worth teaching, best first",
+   "words": "start first begin idea help new find week"
+  },
+  {
+   "when": "What else could Claude do for me?",
+   "add": "what you put off because it’s annoying to start",
+   "gives": "One job to hand over next",
+   "words": "more ideas use delegate annoying boring"
+  }
+ ],
+ "tools": [],
+ "jobs": [],
+ "miss": {},
+ "reads": [
+  "How you do it now",
+  "One good example"
+ ],
+ "steps": [
+  [
+   "Find the job",
+   "You name it, or it finds one in your last week.",
+   "lens"
+  ],
+  [
+   "Ask how you do it",
+   "Seven short questions, one at a time.",
+   "cup"
+  ],
+  [
+   "Write it down",
+   "Your steps, your limits, your words.",
+   "pen"
+  ],
+  [
+   "Try it once",
+   "On your real example, in front of you.",
+   "flag"
+  ],
+  [
+   "Correct it",
+   "The instructions change, not just the answer.",
+   "loop"
+  ],
+  [
+   "Put it on the shelf",
+   "After your yes, with its own picture.",
+   "box"
+  ]
+ ],
+ "links": [
+  [
+   "about-me",
+   "so the skill fits you"
+  ],
+  [
+   "fix-my-skill",
+   "when it gets something wrong later"
+  ]
+ ],
+ "yes": "It is saved only after you’ve seen it work.",
+ "never": "Puts passwords in it.",
+ "get": "Your own skill, tried once",
+ "has": {
+  "when": "I explain the same thing to you every time.",
+  "notfor": "Adding a finished skill from someone else.",
+  "steps": "Try it.** Do the job once on my real example, following only what the skill says.",
+  "reads": "Read my page, so the skill fits me",
+  "yes": "Save it only after I have seen one result and said yes.",
+  "check": "The new skill has all seven parts. Count them.",
+  "result": "One result, tried on my real example."
+ },
+ "example": {
+  "ask": "“every week i write the message for parents with what the class needs. good is under 80 words. i always forget the date.”",
+  "out": "I had enough from your message, so I skipped the questions and tried the skill on your example list. Here is what it wrote:\n\n> Hi all, on Wednesday 12th we go to the museum. Please pack a raincoat and a snack. It is 4 €, by Monday. Thank you!\n\n- **Length:** 25 words, well under 80.\n- **Order:** greeting, date, what to bring, money, thanks.\n- **Names:** it has no child's name.\n\nThe skill follows these rules:\n- **Date:** if the teacher's list has no date, it asks you for one before writing anything. It never guesses.\n- **Money:** if the list has no money, it leaves that line out.\n- **Names:** if the list has a child's name, it leaves it out.\n- **Approval:** it shows you the message and sends nothing until you say yes.\n\nTwo questions before I save it:\n1. Is the result right, or do you want to change something, such as the tone or the \"Hi all\"?\n2. Should I save it now? You would then say **\"parents message\"** and paste the teacher's list."
+ }
+}

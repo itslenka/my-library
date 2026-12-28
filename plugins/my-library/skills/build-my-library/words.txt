@@ -1,0 +1,329 @@
+Back to the library
+Close
+To refresh this page, tell Claude: update my library.
+My <em>library</em>
+Search your # skills
+A skill name, or what’s going on: tired, reply
+Clear
+Tell Claude about you once. Then teach it the jobs you keep explaining, and fix a skill when it gets something wrong.
+Don’t know which one?
+Tell Claude “Use my skill library” and what you need to do. It picks one for you.
+Copy
+Teach <em>Claude</em>
+Four to <em>try</em>
+When to <em>use it</em>
+Tell Claude
+Then add
+Or just type it. The rest you say your way.
+You get
+# of #
+What a skill <em>changes</em>
+The same words, typed to Claude twice. She works in a school office and writes to parents every week.
+“parents message: thu # field day, hats, water, sunscreen, back at #.#”
+Without a skill
+Here’s what I take from your parents’ message:
+Field day, Thursday the #th
+Pack: hats, water, sunscreen
+Back at #:#
+With her own skill
+Hi all, on Thursday #th we have field day. We are back at #.#. Please bring a hat, water and sunscreen. Thank you!
+It knew who reads it, how she writes, and that parents always ask when they are back.
+You could explain all that every time. With a skill you explain it once. Real answers from Claude, shortened. The person is made up.
+Add <em>more</em>
+A skill is a job Claude has learned to do step by step. The ones you make come here by themselves. You can also bring some.
+You got a skill
+Drop the file into Claude and say “add this to my library”.
+You already have some
+Claude finds the skills you use and puts them in here.
+Copied
+Paste it into Claude and keep typing.
+Open Claude
+# skill for
+No skill for
+Not here <em>yet</em>
+Try another word. Or teach Claude this job, and it gets its own place in your library.
+No skill for this yet? Teach Claude
+the job, in your own words.
+For something you need only once, just ask Claude. A skill is for what comes back.
+What comes <em>back</em>
+A real answer from Claude. The person in it is made up.
+Read the whole answer
+How it <em>works</em>
+Watch it work
+Looks at first
+Waits for your yes
+Never:
+Has it got <em>everything?</em>
+of #
+A complete skill has these seven parts. This one has them all, in its own words.
+Step by <em>step</em>
+Who <em>helps</em>
+When it <em>helps</em>
+How it works:
+Read what Claude works from
+Works with
+Show
+All #
+Added by me #
+From plugins #
+Ready-made #
+Not sorted yet
+Your <em>own</em>
+From your <em>plugins</em>
+All plugins
+Show all # skills
+# skills for
+See all #
+A skill is a job Claude has learned to do step by step. Every new one shows up at the top.
+Worth <em>fixing</em>
+Claude read the skills you added and looked for the seven things a good skill says. This is what it didn’t find. Copy the message, paste it into Claude, and it tries the skill on your real example. You see the answer before and after, and nothing is saved until you say yes.
+These three miss the most. # more miss something too: open a skill to see what.
+A complete skill has seven parts. The empty circles are what this one still needs.
+Copy: fix this skill
+Copy: add details
+Copied, paste it into Claude
+Didn’t work
+Type it by hand, it’s short.
+Short <em>cards</em>
+# skills have a short card. When you want a map of how they work and a check of what they’re missing, Claude reads them closely, ten at a time.
+This is a short card, made from what the skill says about itself.
+What it says about <em>itself</em>
+Want to know <em>more?</em>
+Claude can read it closely and add a map of how it works, and what it’s missing.
+It came with the plugin
+It has no description, so Claude may not know when to use it.
+No description inside
+It doesn’t say.
+Read more about
+what you need, in your own words
+Could not be read. Tell Claude: update my library.
+Knows when to start
+Knows what isn’t its job
+Knows what to read first
+Has clear steps
+Has limits and waits for your yes
+Checks its own work
+Says what you get
+It doesn’t say when to start, so Claude may not use it.
+It doesn’t say what isn’t its job, so it can start at the wrong moment.
+It doesn’t say what to read or ask first, so Claude may guess.
+It has no clear steps, so the answer can be different every time.
+Nothing waits for your yes, so it may go further than you want.
+It doesn’t check its own work, so you find the mistakes.
+It doesn’t say what you get, so you may get something else.
+Teach Claude
+You tell Claude about you once, not every time
+One page every other skill reads
+Nothing is saved before your yes.
+Fills a gap with a guess.
+What you tell it
+It’s my first day here
+nothing, just answer the questions
+One page your other skills read
+start setup new first begin
+Something has changed
+what is different now
+Your page, up to date
+update changed new job moved
+It doesn’t sound like me
+what’s wrong, and three messages you really wrote
+Your voice on the page, for every skill
+voice tone style sound rules robot
+What does Claude know about me?
+“show me my page”
+The page, and where it is saved
+show see where saved page delete remove private
+Ask seven things
+The same seven for everyone. “Not decided” is fine.
+Hear how you write
+Three real messages of yours are enough.
+Fill in the page
+Your words, no guesses in the gaps.
+Show it to you
+You correct it and say yes.
+Save it
+In your own Claude, as a skill called who-i-am.
+learns your voice from it
+knows how many hours you have
+knows if a text sounds like you
+Turns a job you repeat into your own skill
+Your own skill, tried once
+It is saved only after you’ve seen it work.
+Puts passwords in it.
+How you do it now
+One good example
+I explain this every time
+what you keep asking for, and one good example
+A skill that does it your way
+repeat again automate teach skill explain
+I do this every week
+what you get, what you do with it, and the result
+The same job in one sentence from you
+weekly routine monthly habit same delegate
+I don’t know what to teach it
+what you did last week, the boring parts too
+Up to three jobs worth teaching, best first
+start first begin idea help new find week
+What else could Claude do for me?
+what you put off because it’s annoying to start
+One job to hand over next
+more ideas use delegate annoying boring
+Find the job
+You name it, or it finds one in your last week.
+Ask how you do it
+Seven short questions, one at a time.
+Write it down
+Your steps, your limits, your words.
+Try it once
+On your real example, in front of you.
+Correct it
+The instructions change, not just the answer.
+Put it on the shelf
+After your yes, with its own picture.
+so the skill fits you
+when it gets something wrong later
+Repairs a skill and shows before and after
+The same job, before and after
+It is saved only after you’ve seen both answers.
+Rewrites the parts that work.
+The whole skill
+The answer you didn’t like
+It did it wrong again
+the skill’s name and the answer you didn’t like
+The line that caused it, fixed
+wrong bad fix broken mistake again
+It's fine, but it isn't me
+the answer, and what you would say instead
+The same answer, your way
+voice style different own stiff
+I want my skill to be better
+the skill’s name and one real example
+Before and after, side by side
+improve better update missing
+Say what’s wrong
+One sentence, in your words.
+Find the cause
+The exact line, or the line that isn’t there.
+Change one thing
+What works stays as it is.
+Do the job again
+Only by what the skill says now.
+Show both answers
+Before and after, next to each other.
+keeps rules that are true for everything
+My head is full
+Sorts the chaos into one next thing
+One next thing and your first ten minutes
+Nothing is dropped for good until you say so.
+Tells you an idea will surely work.
+The page about you
+Everything on your mind
+Everything feels urgent
+everything that is on your mind, in any order
+One thing to start with, the rest on a list
+overwhelmed stress panic chaos anxious busy
+I have too many ideas
+all the ideas, even the silly ones
+One idea to try first
+ideas choose stuck start project
+I can't decide
+what you are choosing between, and why it’s hard
+A small table and one clear pick
+decision decide choose options
+Pour it all out
+Any order, any mess. Nothing gets lost.
+Sort the pile
+Ideas, tasks, decisions and worries, in your words.
+Find the real deadline
+What can’t wait, and what only feels that way.
+Pick one thing
+Small enough to start in ten minutes.
+Park the rest
+Everything else stays safe in a list.
+puts it into your week
+Fits your list into the hours you have
+A week that fits, and a list of what can wait
+Deadlines with other people move only after your yes.
+Plans more hours than you have.
+Your list and free hours
+I can't fit it all in
+your list and how many hours you really have
+A week that fits, and what can wait
+busy overwhelmed time plan week late
+I have a free evening
+how long you have, and what is waiting
+One good use of those hours
+bored tired rest free evening weekend
+What do I do first today?
+your list and when you have to stop
+One thing to begin with, and why
+today priority tomorrow morning
+Take the whole list
+Everything you wrote, plus the hours you have.
+Add up the time
+Your estimates first. Its own are marked as guesses.
+Cut what won’t fit
+A fifth of your hours stays empty on purpose.
+Choose three things
+One of them is what matters to you most.
+Put small jobs together
+The admin goes into one block.
+when you can’t choose
+Writing
+Writes messages that sound like you
+A text ready to copy
+You send it. Claude only writes the draft.
+Invents an excuse, a feeling or a promise.
+The message you got
+I have to answer someone
+the message, and what you want to say
+A reply ready to send
+reply email message answer customer
+I don't know how to say it
+who it’s for, and what you’d say to a friend
+Two versions, warmer and more direct
+say no sorry difficult hard awkward money
+This sounds stiff
+the text you have now
+The same thing, in your words
+rewrite shorter boring formal ai
+Ask who reads it
+And what should happen after they do.
+Say the main thing
+It comes in the first two sentences.
+Write it short
+Your words where you gave some.
+Mark the gaps
+Where only you know the answer, it asks.
+Check the promises
+Every date and number must come from you.
+a second look before you send
+Check it first
+Finds mistakes before somebody else does
+A clear verdict, the worst problems first
+It changes your text only after your yes.
+Praises you to be nice.
+The finished text
+Can I send this?
+the text, and who it’s for
+A yes or no, and what to fix
+send mistake email offer proofread
+AI wrote this and I’m not sure
+what it wrote, and what it was for
+Every fact checked for a source
+ai wrong true fact made up
+Does this add up?
+the numbers or the plan
+Every sum done again, written out
+sum numbers math plan budget
+Ask who it’s for
+Who reads it, and what should they do?
+Trace every fact
+Your page, your message, or no source.
+Redo the sums
+Every one, written out.
+Read it as them
+Where would they stop or get lost?
+Give a verdict
+Send it, fix it, or don’t send it.
+when it needs new words

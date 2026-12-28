@@ -1,0 +1,82 @@
+{
+ "name": "fix-my-skill",
+ "area": "Teach Claude",
+ "line": "Repairs a skill and shows before and after",
+ "object": "mirror",
+ "asks": [
+  {
+   "when": "It did it wrong again",
+   "add": "the skill’s name and the answer you didn’t like",
+   "gives": "The line that caused it, fixed",
+   "words": "wrong bad fix broken mistake again"
+  },
+  {
+   "when": "It's fine, but it isn't me",
+   "add": "the answer, and what you would say instead",
+   "gives": "The same answer, your way",
+   "words": "voice style different own stiff"
+  },
+  {
+   "when": "I want my skill to be better",
+   "add": "the skill’s name and one real example",
+   "gives": "Before and after, side by side",
+   "words": "improve better update missing"
+  }
+ ],
+ "reads": [
+  "The whole skill",
+  "The answer you didn’t like"
+ ],
+ "tools": [],
+ "jobs": [],
+ "steps": [
+  [
+   "Say what’s wrong",
+   "One sentence, in your words.",
+   "note"
+  ],
+  [
+   "Find the cause",
+   "The exact line, or the line that isn’t there.",
+   "lens"
+  ],
+  [
+   "Change one thing",
+   "What works stays as it is.",
+   "pen"
+  ],
+  [
+   "Do the job again",
+   "Only by what the skill says now.",
+   "loop"
+  ],
+  [
+   "Show both answers",
+   "Before and after, next to each other.",
+   "scales"
+  ]
+ ],
+ "links": [
+  [
+   "about-me",
+   "keeps rules that are true for everything"
+  ]
+ ],
+ "yes": "It is saved only after you’ve seen both answers.",
+ "never": "Rewrites the parts that work.",
+ "get": "The same job, before and after",
+ "has": {
+  "when": "A skill did it wrong again and I'm tired of repeating myself.",
+  "notfor": "Making a skill from nothing.",
+  "steps": "Find the cause. Quote it",
+  "reads": "Read the whole skill, every line, and the answer I didn't like.",
+  "yes": "Save the changed skill only after I have seen before and after and said yes.",
+  "check": "The new answer really has what I missed, and still has everything that was good before.",
+  "result": "What went wrong, and the line that caused it."
+ },
+ "miss": {},
+ "example": {
+  "ask": "“it left out when they are back and then nine parents ask me. and i never say pack, i say bring”",
+  "out": "I'm fixing the parents-message skill. I've read it and worked out the cause. Nothing is saved yet.\n\n**What went wrong:** The message left out when the class is back, so nine parents asked. It also said \"pack\" when you say \"bring\".\n\n**Causes:**\n- **\"Pack\":** Step 3 says *\"What to bring: 'Please pack a ...'\"*. The skill told me to write \"pack\", even though your list said \"bring\". The example repeats it.\n- **Missing return time:** *Nothing in the skill says this.* No step mentions times, so \"back at 13.30\" was dropped.\n- **Other parts:** The other parts of the skill are fine. I'm not changing them.\n\n**Before:**\n> Hi all, on Wednesday 12th we go to the museum. Please pack a raincoat and a snack. It is 4 €, by Monday. Thank you!\n\n**After**, run again with the changed skill:\n> Hi all, on Wednesday 12th we go to the museum. We are back at 13.30. Please bring a raincoat and a snack. It is 4 €, by Monday. Thank you!\n\nIt's 29 words, so it's under the 80-word limit. Everything from before is still there.\n\n**Lines I would change:**\n\n| | Old | New |\n|---|---|---|\n| Step 3 | `What to bring: \"Please pack a ...\" Keep the items in the list.` | `What to bring: \"Please bring a ...\" (I say bring, never pack.) Keep the items in the list.` |\n| New, after step 2 | none | `Times, only if the list has any: \"We are back at 13.30.\" Parents always ask when the children are back. Use the same for a start or pickup time.` |\n| Example message | `Please pack a raincoat and a snack.` | `We are back at 13.30. Please bring a raincoat and a snack.` |\n| Example list | `wed 12 museum, bring raincoat and snack, 4 euros by monday` | `wed 12 museum, bring raincoat and snack, 4 euros by monday, back at 13.30` |\n| Check yourself | `...no names, under 80 words, money only if the list had it.` | `...no names, under 80 words, money only if the list had it, every time in the list is in the message.` |\n\nThe new line is wide on purpose. It covers any time in a list, not just \"back at\", so it should still work next week with a different trip.\n\n\"I say bring, never pack\" might be true for all your writing, not just this skill. I can add it to \"My rules\" on the page about you, so every skill knows it.\n\n**Save it?** If you say yes, I'll write the whole skill to `my-library/incoming/parents-message/SKILL.md`. The old version is kept."
+ }
+}
