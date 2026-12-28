@@ -1,0 +1,12 @@
+{
+  "name": "itslenka",
+  "owner": { "name": "Lenka, @itslenka.m" },
+  "description": "My library, with every new skill from my videos.",
+  "plugins": [
+    {
+      "name": "my-library",
+      "source": "./plugins/my-library",
+      "description": "Tell Claude about you once, teach it the jobs you keep explaining, and get the new skills from my videos."
+    }
+  ]
+}
